@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>All Events | Campus Event Connect</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="this show the event of all the school activities" />
+    <meta name="author" content="Peter Ekanem">
+
+    <link rel="stylesheet" href="styles/main.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="image/favicon.ico" type="image/x-icon">
+
+
+    <script defer src="script/main.js"></script>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <h1>Campus Event Connect</h1>
+        </div>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="calendar.html">Calendar</a></li>
+                <li><a href="saved.html">Saved Events</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Page Title -->
+    <section>
+        <h2>All Campus Events</h2>
+
+        <!-- Search and Filter -->
+        <div class="filter-container">
+
+            <input type="text" id="searchInput" placeholder="Search events...">
+
+            <select id="categoryFilter">
+                <option value="all">All Categories</option>
+                <option value="academic">Academic</option>
+                <option value="social">Social</option>
+                <option value="spiritual">Spiritual</option>
+            </select>
+
+        </div>
+
+        <!-- Events Grid -->
+        <div class="event-container" id="allEvents">
+            <!-- JavaScript will load events here -->
+        </div>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Campus Event Connect | Designed by Peter Ekanem</p>
+    </footer>
+
+</body>
+</html>
